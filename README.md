@@ -232,7 +232,7 @@ If you use this code or its results in your work, please cite:
 @article{asgedom2026bioeconomic,
   title={Endogenous market pricing, isoelastic demand, and spatial reserve
          thresholds in bioeconomic fisheries: hysteresis and optimal management},
-  author={Asgedom, Abadi Abraha and Kefela, Yohannes Yirga},
+  author={Asgedom, Abadi Abraha},
   journal={Natural Resource Modeling},
   year={2026},
   publisher={Wiley},
@@ -276,9 +276,6 @@ For bug reports:
   - Department of Mathematics, Mekelle University
   - Email: [abadi.abraha@mu.edu.et](mailto:abadi.abraha@mu.edu.et)
   - GitHub: [@abadiabraha20](https://github.com/abadiabraha20)
-
-- **Yohannes Yirga Kefela**
-  - Department of Mathematics, Mekelle University
 
 ---
 
