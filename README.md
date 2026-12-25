@@ -69,12 +69,12 @@ bioeconomic_fishery_model/
 │   ├── Fig2.png                        # spatial_threshold
 │   ├── Fig3.png                        # validation
 │   ├── Fig4.png                        # bifurcation_a
-│   ├── Fig5_cost.png                   # bifurcation_cost
-│   ├── Fig6_twoparam.png               # two_param
-│   ├── Fig5_timescale.png              # timescale_structure
-│   ├── Fig6_early_warning.png          # early_warning
+│   ├── Fig5.png                        # bifurcation_cost
+│   ├── Fig6.png                        # two_param
+│   ├── Fig7.png                        # timescale_structure
+│   ├── Fig8.png                        # early_warning
 │   ├── Fig9.png                        # tax
-│   └── Mpa_effects.png                 # mpa
+│   └── Fig10.png                       # mpa
 │
 ├── data/
 │   ├── table2_parameters.csv           # Table 2: area-normalized estimates
