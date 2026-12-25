@@ -6,7 +6,7 @@
 
 Reproducibility repository for the manuscript:
 
-> **Asgedom, A.A., and Kefela, Y.Y. (2026).** *Endogenous Market Pricing, Isoelastic Demand, and Spatial Reserve Thresholds in Bioeconomic Fisheries: Hysteresis and Optimal Management.* Natural Resource Modeling, Wiley.
+> **Asgedom, A.A. (2026).** *Endogenous Market Pricing, Isoelastic Demand, and Spatial Reserve Thresholds in Bioeconomic Fisheries: Hysteresis and Optimal Management.* Natural Resource Modeling, Wiley.
 
 This repository contains the complete Python implementation for all theoretical results, numerical bifurcation analyses, empirical calibration, sensitivity analyses, and figures in the manuscript.
 
